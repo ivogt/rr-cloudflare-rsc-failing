@@ -18,17 +18,12 @@ See also [`rsc-movies`](https://github.com/hi-ogawa/rsc-movies/).
 Or try it locally by:
 
 ```sh
-npx giget gh:vitejs/vite-plugin-react/packages/plugin-rsc/examples/react-router my-app
+npx giget gh:https://github.com/ivogt/rr-cloudflare-rsc-failing my-app
 cd my-app
-npm i
-npm run dev
-npm run build
-npm run preview
+yarn i
+yarn run dev
+yarn run build
+yarn run preview
 
-# run on @cloudflare/vite-plugin and deploy.
-# a separate configuration is found in ./cf/vite.config.ts
-npm run cf-dev
-npm run cf-build
-npm run cf-preview
-npm run cf-release
+
 ```
