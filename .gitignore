@@ -1,0 +1,5 @@
+.wrangler/.DS_Store
+.wrangler/deploy/config.json
+node_modules/
+dist/
+build/
